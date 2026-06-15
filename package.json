@@ -1,0 +1,24 @@
+{
+  "name": "nestjs-fastify-middleware-repro",
+  "version": "1.0.0",
+  "description": "Reproduction: NestJS Fastify middleware skips controller root routes after nestjs/nest#17094",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx main.ts",
+    "test:good": "npm install @nestjs/common@11.1.24 @nestjs/core@11.1.24 @nestjs/platform-fastify@11.1.24 && tsx main.ts",
+    "test:bad": "npm install @nestjs/common@11.1.26 @nestjs/core@11.1.26 @nestjs/platform-fastify@11.1.26 && tsx main.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.26",
+    "@nestjs/core": "^11.1.26",
+    "@nestjs/platform-fastify": "^11.1.26",
+    "fastify": "^5.0.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
